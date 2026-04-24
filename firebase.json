@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "clima-comunidad",
+          "appId": "1:81503341567:android:96d4509fa929f37fc0b5ca",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "clima-comunidad",
+          "configurations": {
+            "android": "1:81503341567:android:96d4509fa929f37fc0b5ca",
+            "ios": "1:81503341567:ios:715d5d84e19c5609c0b5ca",
+            "macos": "1:81503341567:ios:715d5d84e19c5609c0b5ca",
+            "web": "1:81503341567:web:80c9bb089fb60e80c0b5ca",
+            "windows": "1:81503341567:web:2e76c18a813240e2c0b5ca"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

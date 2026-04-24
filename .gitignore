@@ -1,0 +1,9 @@
+﻿.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+.idea/
+google-services.json
+firebase_options.dart
+lib/config/constants.dart
